@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Baramati Connect",
+  "description": "A hyper-local digital hub for Baramati city, featuring a curated directory of shops, malls, hotels, and exclusive local offers with AI-powered smart recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
